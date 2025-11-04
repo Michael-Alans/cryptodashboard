@@ -12,7 +12,7 @@ const Header = () => {
   
     return (
       <header className="header">
-        <span><Link href="/" className="nav-link" id="logo">cryptoLens</Link></span>
+        <span><Link href="/" className="nav-link" id="logo">crypto Dashboard</Link></span>
         <button onClick={() => dispatch(toggleTheme())}>
           {theme === 'light' ? '🌙' : '☀️'}
         </button>
